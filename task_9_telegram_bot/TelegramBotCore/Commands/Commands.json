@@ -1,0 +1,9 @@
+{
+  "StartChar": "/",
+  "Commands": {
+    "start": 0,
+    "listCommands": 1,
+    "rate": 2,
+    "currencies": 3
+  }
+}
